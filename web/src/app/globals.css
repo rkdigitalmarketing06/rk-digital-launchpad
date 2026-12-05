@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RK brand tokens — copied exactly from the original site's src/index.css. */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 10%;
+    --card: 250 50% 98%;
+    --card-foreground: 240 10% 10%;
+    --primary: 262 72% 55%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 250 20% 96%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 24 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --border: 250 20% 90%;
+    --radius: 1rem;
+    --heading: 240 33% 14%;
+    --body: 0 0% 27%;
+    --body-muted: 0 0% 40%;
+    --dark-bg: 0 0% 5%;
+  }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-body font-body antialiased; }
+  h1, h2, h3, h4, h5, h6 { @apply font-heading text-heading; }
+  :focus-visible { outline: 3px solid hsl(var(--primary)); outline-offset: 2px; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30; }
+  .btn-primary { @apply btn gradient-primary text-white shadow-lg shadow-primary/20 hover:opacity-95; }
+  .btn-outline { @apply btn border-2 border-primary text-primary hover:bg-primary hover:text-white; }
+  .eyebrow { @apply inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-primary; }
+  .card { @apply rounded-2xl border border-border/70 bg-card p-6; }
+  .field { @apply w-full rounded-xl border border-border bg-white px-4 py-3 text-sm text-heading placeholder:text-body-muted focus:outline-none focus:ring-2 focus:ring-primary/40; }
+  .prose-rk h2 { @apply mt-10 mb-3 text-2xl font-bold; }
+  .prose-rk h3 { @apply mt-6 mb-2 text-lg font-semibold; }
+  .prose-rk p { @apply mb-4 leading-7; }
+  .prose-rk ul { @apply mb-4 list-disc space-y-1 pl-6; }
+  .prose-rk a { @apply text-primary underline; }
+}
+
+@layer utilities {
+  .gradient-primary { background: linear-gradient(135deg, hsl(262, 72%, 55%), hsl(24, 100%, 50%)); }
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(262, 72%, 55%), hsl(24, 100%, 50%));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+}

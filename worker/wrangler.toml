@@ -1,0 +1,19 @@
+name = "rk-api"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Free plan: 5 cron triggers per account. We use 2.
+[triggers]
+crons = ["30 2 * * *", "0 3 * * 1"]  # 08:00 IST daily digest + email retry; 08:30 IST Monday weekly report
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rk_crm"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"  # from `wrangler d1 create rk_crm`
+migrations_dir = "migrations"
+
+[vars]
+ALLOWED_ORIGINS = "https://rkdigitalmarketing.co.in,http://localhost:3000"
+SITE_URL = "https://rkdigitalmarketing.co.in"
+# Set these as secrets with `wrangler secret put NAME` (see /.env.example):
+# ADMIN_NOTIFY_EMAIL, EMAIL_FROM, RESEND_API_KEY, SESSION_SECRET, IP_HASH_SALT, TURNSTILE_SECRET (optional)
