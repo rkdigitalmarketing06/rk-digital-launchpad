@@ -7,7 +7,7 @@ export const SITE = {
   email: "rkdigitalmarketing06@gmail.com",
   location: "Tamil Nadu, India",
   country: "India",
-  instagram: "https://www.instagram.com/lets_groww_digitally",
+  instagram: "https://www.instagram.com/withlovedigitally",
   facebook: "https://www.facebook.com/share/1C1wDz8VtR/",
   remoteNote:
     "RK Digital Marketing is based in India and works with clients in the USA, UK, Australia, UAE and Canada remotely, over email, video calls and shared project tools.",

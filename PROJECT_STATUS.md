@@ -49,7 +49,7 @@ _Last updated: 2026-12-05 (session 1). Read this before every session, then cont
 - GA4 measurement ID, Meta Pixel ID, Search Console access.
 - Genuine portfolio items and case studies with client permission.
 - Real prices (pricing page currently says "Quoted after consultation").
-- Which Instagram account is official: blueprint says "RK Digitalmarketing", the current site links `@lets_groww_digitally`.
+- ~~Official Instagram~~ confirmed 2026-12-06: `@withlovedigitally` (new site updated; the live root site still links `@lets_groww_digitally`).
 - Confirmation that the existing site's statistics ("500+ Happy Clients", "200+ Projects", case-study numbers) are
   verified. They were NOT carried into the new site.
 - Transparent PNG/SVG of the logo (optional, nicer header and emails).

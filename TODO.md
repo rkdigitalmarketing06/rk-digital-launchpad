@@ -8,7 +8,7 @@
 - [ ] GA4 ID, Meta Pixel ID, Search Console access.
 - [ ] Genuine portfolio items / case studies with written client permission.
 - [ ] Price list for the pricing page (or keep "Quoted after consultation").
-- [ ] Confirm official Instagram handle.
+- [x] Official Instagram confirmed by RK on 2026-12-06: @withlovedigitally (new site updated).
 - [ ] Confirm whether old-site stats ("500+ Happy Clients", etc.) are verifiable; they are excluded until confirmed.
 - [ ] Transparent logo file (PNG/SVG), optional.
 - [ ] Legal review of privacy policy and terms for each market.
