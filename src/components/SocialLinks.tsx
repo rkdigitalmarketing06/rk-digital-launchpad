@@ -14,7 +14,7 @@ const socials = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/lets_groww_digitally?igsh=cHM0dDhrem1xdDc4",
+    href: "https://www.instagram.com/withlovedigitally",
     color: "hover:bg-gradient-to-br hover:from-[#f09433] hover:via-[#e6683c] hover:via-[#dc2743] hover:via-[#cc2366] hover:to-[#bc1888] hover:border-[#e6683c]",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
